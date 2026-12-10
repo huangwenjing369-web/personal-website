@@ -10,7 +10,18 @@
     <meta name="theme-color" content="#ffffff" />
     <title>关于我｜黄文静</title>
     <link rel="icon" href="assets/favicon-48097712.png" type="image/png" />
-    <link rel="preload" href="assets/page-about.jpg" as="image" />
+    <link
+      rel="preload"
+      href="assets/optimized/page-about-full.webp"
+      as="image"
+      type="image/webp"
+      imagesrcset="
+        assets/optimized/page-about-960.webp 960w,
+        assets/optimized/page-about-1440.webp 1440w,
+        assets/optimized/page-about-full.webp 1920w
+      "
+      imagesizes="100vw"
+    />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
@@ -22,9 +33,17 @@
         <img
           class="design-art"
           src="assets/page-about.jpg"
+          srcset="
+            assets/optimized/page-about-960.webp   960w,
+            assets/optimized/page-about-1440.webp 1440w,
+            assets/optimized/page-about-full.webp 1920w
+          "
+          sizes="100vw"
           width="1920"
           height="3553"
           alt="关于黄文静页面设计：个人信息、自我评价、设计工具与兴趣爱好"
+          fetchpriority="high"
+          decoding="async"
         />
 
         <div class="about-tools" aria-label="常用设计工具">

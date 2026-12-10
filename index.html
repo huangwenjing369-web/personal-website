@@ -10,7 +10,18 @@
     <meta name="theme-color" content="#ffffff" />
     <title>黄文静｜个人网站</title>
     <link rel="icon" href="assets/favicon-48097712.png" type="image/png" />
-    <link rel="preload" href="assets/home-base.png" as="image" />
+    <link
+      rel="preload"
+      href="assets/optimized/home-base-full.webp"
+      as="image"
+      type="image/webp"
+      imagesrcset="
+        assets/optimized/home-base-960.webp 960w,
+        assets/optimized/home-base-1440.webp 1440w,
+        assets/optimized/home-base-full.webp 1920w
+      "
+      imagesizes="100vw"
+    />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
@@ -21,10 +32,18 @@
       <div class="design-stage design-stage--home home-stage">
         <img
           class="design-art home-base-art"
-          src="assets/home-base.png"
+          src="assets/home-base.jpg"
+          srcset="
+            assets/optimized/home-base-960.webp   960w,
+            assets/optimized/home-base-1440.webp 1440w,
+            assets/optimized/home-base-full.webp 1920w
+          "
+          sizes="100vw"
           width="1920"
           height="1080"
           alt="黄文静个人网站首页设计：手绘标题与草地上的人物插画"
+          fetchpriority="high"
+          decoding="async"
         />
 
         <div class="home-title-enter">

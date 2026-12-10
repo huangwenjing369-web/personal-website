@@ -84,6 +84,17 @@ if (document.body.dataset.page === "works") {
       resetCardMotion(card);
     });
   });
+
+  const warmHoverImage = () => {
+    const image = new Image();
+    image.src = "assets/optimized/page-works-full.webp";
+  };
+
+  if ("requestIdleCallback" in window) {
+    window.requestIdleCallback(warmHoverImage, { timeout: 1800 });
+  } else {
+    window.setTimeout(warmHoverImage, 1200);
+  }
 }
 
 if (document.body.dataset.page === "project") {

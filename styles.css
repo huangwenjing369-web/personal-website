@@ -1092,7 +1092,6 @@ img {
   left: -1.8229cqw;
   width: calc(100% + 1.8229cqw);
   height: calc(100% + 3.125cqw);
-  background-image: url("assets/page-works.jpg");
   background-repeat: no-repeat;
   background-position:
     calc(var(--work-bg-x) + 1.8229cqw)
@@ -1103,6 +1102,7 @@ img {
 
 .hotspot--work:hover::after,
 .hotspot--work:focus-visible::after {
+  background-image: url("assets/optimized/page-works-full.webp");
   opacity: 1;
   transform: translate3d(
       var(--work-follow-x),

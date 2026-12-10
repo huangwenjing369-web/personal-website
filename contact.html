@@ -10,7 +10,18 @@
     <meta name="theme-color" content="#ffffff" />
     <title>联系我｜黄文静</title>
     <link rel="icon" href="assets/favicon-48097712.png" type="image/png" />
-    <link rel="preload" href="assets/page-contact.jpg" as="image" />
+    <link
+      rel="preload"
+      href="assets/optimized/page-contact-full.webp"
+      as="image"
+      type="image/webp"
+      imagesrcset="
+        assets/optimized/page-contact-960.webp 960w,
+        assets/optimized/page-contact-1440.webp 1440w,
+        assets/optimized/page-contact-full.webp 1920w
+      "
+      imagesizes="100vw"
+    />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
@@ -22,9 +33,17 @@
         <img
           class="design-art"
           src="assets/page-contact.jpg"
+          srcset="
+            assets/optimized/page-contact-960.webp   960w,
+            assets/optimized/page-contact-1440.webp 1440w,
+            assets/optimized/page-contact-full.webp 1920w
+          "
+          sizes="100vw"
           width="1920"
           height="2269"
           alt="联系黄文静页面设计：手绘联系标题、电话、微信、邮箱、小红书和浇花人物插画"
+          fetchpriority="high"
+          decoding="async"
         />
 
         <a class="hotspot hotspot--back" href="index.html" aria-label="返回首页">

@@ -10,7 +10,18 @@
     <meta name="theme-color" content="#ffffff" />
     <title>作品｜黄文静</title>
     <link rel="icon" href="assets/favicon-48097712.png" type="image/png" />
-    <link rel="preload" href="assets/page-works.jpg" as="image" />
+    <link
+      rel="preload"
+      href="assets/optimized/page-works-full.webp"
+      as="image"
+      type="image/webp"
+      imagesrcset="
+        assets/optimized/page-works-960.webp 960w,
+        assets/optimized/page-works-1440.webp 1440w,
+        assets/optimized/page-works-full.webp 1920w
+      "
+      imagesizes="100vw"
+    />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
@@ -22,9 +33,17 @@
         <img
           class="design-art"
           src="assets/page-works.jpg"
+          srcset="
+            assets/optimized/page-works-960.webp   960w,
+            assets/optimized/page-works-1440.webp 1440w,
+            assets/optimized/page-works-full.webp 1920w
+          "
+          sizes="100vw"
           width="1920"
           height="3261"
           alt="黄文静作品页面设计：八台手绘电视机展示不同项目案例"
+          fetchpriority="high"
+          decoding="async"
         />
 
         <a class="hotspot hotspot--back" href="index.html" aria-label="返回首页">
