@@ -14,7 +14,8 @@ npx serve .
 
 ## 在线访问
 
-- 网站：[https://huangwenjing369-web.github.io/personal-website/](https://huangwenjing369-web.github.io/personal-website/)
+- 正式网站：[https://huangwenjing-portfolio-live.surge.sh](https://huangwenjing-portfolio-live.surge.sh)
+- GitHub Pages 备用：[https://huangwenjing369-web.github.io/personal-website/](https://huangwenjing369-web.github.io/personal-website/)
 - GitHub：[https://github.com/huangwenjing369-web/personal-website](https://github.com/huangwenjing369-web/personal-website)
 
 ## 页面
